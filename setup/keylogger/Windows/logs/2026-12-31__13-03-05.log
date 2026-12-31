@@ -15,3 +15,6 @@ git_add_./commit
 [RSHIFT]'notifications[RSHIFT]'
 
 git_add_.
+/commit
+[RSHIFT]'notifications[RSHIFT]'
+add_optional_[BACKSPACE],_time-limited_location_sharing_during_an_active_git_add_.

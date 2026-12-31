@@ -4,6 +4,7 @@ import '../services/auth_service.dart';
 import 'edit_profile_screen.dart';
 import 'house_manual_screen.dart';
 import 'maintenance_reports_screen.dart';
+import 'reviews_screen.dart';
 import 'verification_screen.dart';
 
 class ProfileScreen extends StatelessWidget {
@@ -136,6 +137,17 @@ class ProfileScreen extends StatelessWidget {
                           authService: authService,
                           onAccountUpdated: onAccountUpdated,
                         ),
+                      ),
+                    ),
+                  ),
+                  const Divider(height: 1),
+                  ListTile(
+                    leading: const Icon(Icons.star_outline),
+                    title: const Text('Reviews & Ratings'),
+                    trailing: const Icon(Icons.chevron_right),
+                    onTap: () => Navigator.of(context).push(
+                      MaterialPageRoute(
+                        builder: (_) => const ReviewsScreen(),
                       ),
                     ),
                   ),
