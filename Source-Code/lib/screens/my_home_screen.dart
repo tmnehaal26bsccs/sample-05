@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'edit_home_screen.dart';
 import 'house_manual_screen.dart';
+import 'location_sharing_screen.dart';
 import 'maintenance_reports_screen.dart';
 import 'parcel_log_screen.dart';
 import 'reminders_screen.dart';
@@ -152,6 +153,14 @@ class _MyHomeScreenState extends State<MyHomeScreen> {
                     subtitle: const Text('Log and resolve household issues'),
                     trailing: const Icon(Icons.chevron_right),
                     onTap: () => _open(context, const MaintenanceReportsScreen()),
+                  ),
+                  const Divider(height: 1),
+                  ListTile(
+                    leading: const Icon(Icons.location_on_outlined),
+                    title: const Text('Location Sharing'),
+                    subtitle: const Text('Optional, time-limited, off by default'),
+                    trailing: const Icon(Icons.chevron_right),
+                    onTap: () => _open(context, const LocationSharingScreen()),
                   ),
                 ],
               ),
