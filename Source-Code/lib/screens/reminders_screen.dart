@@ -12,6 +12,8 @@ class RemindersScreen extends StatefulWidget {
 
 class _RemindersScreenState extends State<RemindersScreen> {
   late final List<Reminder> _reminders = List<Reminder>.from(SeedData.reminders);
+  int _reminderLeadMinutes = 30;
+  String? _feedback;
 
   String _fmtTime(DateTime d) {
     final hh = d.hour.toString().padLeft(2, '0');
@@ -19,8 +21,24 @@ class _RemindersScreenState extends State<RemindersScreen> {
     return '$hh:$mm';
   }
 
+  String _fmtDateTime(DateTime d) =>
+      '${d.year}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')} ${_fmtTime(d)}';
+
+  bool _isMissed(Reminder r, DateTime now) =>
+      !r.isCompleted && r.dueAt.isBefore(now);
+
+  bool _isDuplicate(Reminder candidate) => _reminders.any(
+        (existing) =>
+            existing.title.trim().toLowerCase() ==
+                candidate.title.trim().toLowerCase() &&
+            existing.dueAt.hour == candidate.dueAt.hour &&
+            existing.dueAt.minute == candidate.dueAt.minute &&
+            existing.isRecurring == candidate.isRecurring,
+      );
+
   void _toggleDone(int index, bool value) {
     final r = _reminders[index];
+    final now = DateTime.now();
     setState(() {
       _reminders[index] = Reminder(
         id: r.id,
@@ -32,8 +50,11 @@ class _RemindersScreenState extends State<RemindersScreen> {
         isRecurring: r.isRecurring,
         recurrenceRule: r.recurrenceRule,
         isCompleted: value,
-        completedAt: value ? DateTime.now() : null,
+        completedAt: value ? now : null,
       );
+      _feedback = value
+          ? 'Marked "${r.title}" complete at ${_fmtTime(now)}.'
+          : 'Marked "${r.title}" incomplete.';
     });
   }
 
@@ -161,12 +182,30 @@ class _RemindersScreenState extends State<RemindersScreen> {
     notesController.dispose();
 
     if (created != null && mounted) {
-      setState(() => _reminders.insert(0, created));
+      if (_isDuplicate(created)) {
+        setState(() {
+          _feedback =
+              'Duplicate prevented: "${created.title}" at ${_fmtTime(created.dueAt)} already exists.';
+        });
+        return;
+      }
+      setState(() {
+        _reminders.insert(0, created);
+        _feedback =
+            'Added "${created.title}" with ${_reminderLeadMinutes}m advance reminder.';
+      });
     }
   }
 
   @override
   Widget build(BuildContext context) {
+    final now = DateTime.now();
+    final total = _reminders.length;
+    final completed = _reminders.where((r) => r.isCompleted).length;
+    final missed = _reminders.where((r) => _isMissed(r, now)).length;
+    final progress = total == 0 ? 0.0 : completed / total;
+    final colorScheme = Theme.of(context).colorScheme;
+
     return Scaffold(
       appBar: AppBar(title: const Text('Reminders & Tasks')),
       floatingActionButton: FloatingActionButton.extended(
@@ -175,24 +214,77 @@ class _RemindersScreenState extends State<RemindersScreen> {
         label: const Text('New Task'),
       ),
       body: SafeArea(
-        child: ListView.builder(
+        child: ListView(
           padding: const EdgeInsets.all(16),
-          itemCount: _reminders.length,
-          itemBuilder: (context, index) {
-            final r = _reminders[index];
-            return Card(
-              child: CheckboxListTile(
-                value: r.isCompleted,
-                onChanged: (v) => _toggleDone(index, v ?? false),
-                title: Text(r.title),
-                subtitle: Text(
-                  '${r.isRecurring ? 'Daily' : 'One-time'} • Due ${_fmtTime(r.dueAt)}'
-                  '${r.notes.isNotEmpty ? '\n${r.notes}' : ''}',
+          children: [
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.all(16),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      'Progress: $completed / $total completed',
+                      style: Theme.of(context).textTheme.titleMedium,
+                    ),
+                    const SizedBox(height: 8),
+                    LinearProgressIndicator(value: progress),
+                    const SizedBox(height: 8),
+                    Text(
+                      missed > 0
+                          ? 'Missed tasks: $missed (overdue)'
+                          : 'No missed tasks',
+                      style: TextStyle(
+                        color: missed > 0 ? colorScheme.error : null,
+                      ),
+                    ),
+                  ],
                 ),
-                isThreeLine: r.notes.isNotEmpty,
               ),
-            );
-          },
+            ),
+            const SizedBox(height: 8),
+            Card(
+              child: ListTile(
+                leading: const Icon(Icons.notifications_active_outlined),
+                title: const Text('Reminder Lead Time'),
+                subtitle: Text('Alert $_reminderLeadMinutes minutes before due time'),
+                trailing: DropdownButton<int>(
+                  value: _reminderLeadMinutes,
+                  items: const [
+                    DropdownMenuItem(value: 15, child: Text('15 min')),
+                    DropdownMenuItem(value: 30, child: Text('30 min')),
+                    DropdownMenuItem(value: 60, child: Text('60 min')),
+                  ],
+                  onChanged: (v) {
+                    if (v != null) setState(() => _reminderLeadMinutes = v);
+                  },
+                ),
+              ),
+            ),
+            if (_feedback != null) ...[
+              const SizedBox(height: 8),
+              Text(_feedback!, style: Theme.of(context).textTheme.bodySmall),
+            ],
+            const SizedBox(height: 12),
+            ...List.generate(_reminders.length, (index) {
+              final r = _reminders[index];
+              final isMissed = _isMissed(r, now);
+              return Card(
+                child: CheckboxListTile(
+                  value: r.isCompleted,
+                  onChanged: (v) => _toggleDone(index, v ?? false),
+                  title: Text(r.title),
+                  subtitle: Text(
+                    '${r.isRecurring ? 'Daily' : 'One-time'} • Due ${_fmtTime(r.dueAt)}'
+                    '${isMissed ? ' • MISSED' : ''}'
+                    '${r.completedAt != null ? '\nCompleted: ${_fmtDateTime(r.completedAt!)}' : ''}'
+                    '${r.notes.isNotEmpty ? '\n${r.notes}' : ''}',
+                  ),
+                  isThreeLine: true,
+                ),
+              );
+            }),
+          ],
         ),
       ),
     );
