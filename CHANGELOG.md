@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [c0d507c] - 2026-12-31 12:33:46 IST
+
+- **Progression**: `dc5423a` --> `26d340d` --> `c0d507c`
+- **Old Commit Hash**: `dc5423a`
+- **New Commit Hash**: `c0d507c`
+- **Timestamp (IST)**: `2026-12-31 12:33:46 IST`
+- **Commit Message**: `digital house manual`
+
+### Progression Summary
+Updated `Source-Code/lib/screens/house_manual_screen.dart` to let owners create and edit a digital house manual.
+Added dedicated sections for Appliances, Wi-Fi (private), Rubbish & Recycling, Plants, Pets, and Access Details (private).
+Enforced access control with `HomeAccessService.canViewPrivateHomeDetails()` and `toVisibleSections()` so private sections only appear to the owner or accepted sitter during the permitted window.
+Restricted the `Edit Manual` action strictly to the home owner.
+
+### Keylogger Report
+Latest log file exists at `setup/keylogger/Windows/logs/2026-12-31__12-00-00.log` (contents not read).
+Session changes correspond directly to the digital house manual screen committed in `c0d507c`.
+Both commits are pushed to `origin` as explicitly requested by the user.
+
+---
+
 ## [dc5423a] - 2026-12-31 12:31:50 IST
 
 - **Progression**: `3695e94` --> `4817621` --> `dc5423a`
