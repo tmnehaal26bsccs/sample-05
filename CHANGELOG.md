@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [0d825e9] - 2026-12-31 12:37:56 IST
+
+- **Progression**: `c0d507c` --> `1dfda05` --> `0d825e9`
+- **Old Commit Hash**: `c0d507c`
+- **New Commit Hash**: `0d825e9`
+- **Timestamp (IST)**: `2026-12-31 12:37:56 IST`
+- **Commit Message**: `checklist builder`
+
+### Progression Summary
+Updated `Source-Code/lib/screens/reminders_screen.dart` to let owners create daily or one-time tasks and reminders.
+Added category selection for Plant watering, Pet feeding, Walk, and Home check.
+Included a due time picker (`showTimePicker`), notes field, and completion checkboxes seeded from `SeedData.reminders`.
+
+### Keylogger Report
+Latest log file exists at `setup/keylogger/Windows/logs/2026-12-31__12-00-00.log` (contents not read).
+Session changes correspond directly to the checklist/reminders builder committed in `0d825e9`.
+Both commits are pushed to `origin` as explicitly requested by the user.
+
+---
+
 ## [c0d507c] - 2026-12-31 12:33:46 IST
 
 - **Progression**: `dc5423a` --> `26d340d` --> `c0d507c`
