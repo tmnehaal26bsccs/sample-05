@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [dc5423a] - 2026-12-31 12:31:50 IST
+
+- **Progression**: `3695e94` --> `4817621` --> `dc5423a`
+- **Old Commit Hash**: `3695e94`
+- **New Commit Hash**: `dc5423a`
+- **Timestamp (IST)**: `2026-12-31 12:31:50 IST`
+- **Commit Message**: `private home access`
+
+### Progression Summary
+Added `HomeAccessService` in `Source-Code/lib/services/home_access_service.dart` enforcing private home detail access on the service layer.
+Restricted exact address and entry instructions to the owner (always) or the accepted sitter from 48 hours before `startDate` until `endDate`.
+Ensured public views and `toPublicJson()` never expose private address, entry, Wi-Fi, alarm, or emergency contact fields.
+Added 7 unit tests in `Source-Code/test/home_access_service_test.dart` covering owner, accepted sitter window, early/late denials, and public redaction.
+
+### Keylogger Report
+Latest log file exists at `setup/keylogger/Windows/logs/2026-12-31__12-00-00.log` (contents not read).
+Session changes correspond directly to the private home access enforcement and tests committed in `dc5423a`.
+Both commits are pushed to `origin` as explicitly requested by the user.
+
+---
+
 ## [3695e94] - 2026-12-31 12:28:15 IST
 
 - **Progression**: `d6ac607` --> `5ce79be` --> `3695e94`
