@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'house_manual_screen.dart';
 import 'maintenance_reports_screen.dart';
+import 'notifications_screen.dart';
 import 'parcel_log_screen.dart';
 import 'photo_updates_screen.dart';
 import 'reminders_screen.dart';
@@ -21,7 +22,16 @@ class HomeScreen extends StatelessWidget {
     final textTheme = Theme.of(context).textTheme;
 
     return Scaffold(
-      appBar: AppBar(title: const Text('HomeSitter')),
+      appBar: AppBar(
+        title: const Text('HomeSitter'),
+        actions: [
+          IconButton(
+            tooltip: 'Notifications',
+            icon: const Icon(Icons.notifications_outlined),
+            onPressed: () => _open(context, const NotificationsScreen()),
+          ),
+        ],
+      ),
       body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.all(16),
