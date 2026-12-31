@@ -5,6 +5,7 @@ import '../services/seed_data.dart';
 import 'applications_screen.dart';
 import 'browse_matches_screen.dart';
 import 'edit_sit_screen.dart';
+import 'swaps_screen.dart';
 
 class SitsScreen extends StatefulWidget {
   const SitsScreen({super.key});
@@ -111,6 +112,14 @@ class _SitsScreenState extends State<SitsScreen> {
                         ),
                       ),
                       child: const Text('Matches'),
+                    ),
+                    TextButton(
+                      onPressed: () => Navigator.of(context).push(
+                        MaterialPageRoute(
+                          builder: (_) => const SwapsScreen(),
+                        ),
+                      ),
+                      child: const Text('Swaps'),
                     ),
                   ],
                 ),
