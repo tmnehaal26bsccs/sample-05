@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [a2b7359] - 2026-12-31 13:22:36 IST
+
+- **Progression**: `7279370` --> `886f7dd` --> `a2b7359`
+- **Old Commit Hash**: `7279370`
+- **New Commit Hash**: `a2b7359`
+- **Timestamp (IST)**: `2026-12-31 13:22:36 IST`
+- **Commit Message**: `home swap`
+
+### Progression Summary
+Added `SwapsScreen` in `Source-Code/lib/screens/swaps_screen.dart` for optional no-payment house swap proposals.
+Required both families to be verified and have completed sits before proposing a swap.
+Enforced mutual acceptance so both Family A and Family B must accept to confirm the swap.
+Added a `Swaps` button in `SitsScreen` linking to `SwapsScreen`.
+
+### Keylogger Report
+Latest log file exists at `setup/keylogger/Windows/logs/2026-12-31__13-03-05.log` (contents not read).
+Session changes correspond directly to the optional house swap feature committed in `a2b7359`.
+Both commits are pushed to `origin` as explicitly requested by the user.
+
+---
+
 ## [7279370] - 2026-12-31 13:20:03 IST
 
 - **Progression**: `5259b15` --> `19755fd` --> `7279370`
