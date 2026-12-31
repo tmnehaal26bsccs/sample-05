@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [3695e94] - 2026-12-31 12:28:15 IST
+
+- **Progression**: `d6ac607` --> `5ce79be` --> `3695e94`
+- **Old Commit Hash**: `d6ac607`
+- **New Commit Hash**: `3695e94`
+- **Timestamp (IST)**: `2026-12-31 12:28:15 IST`
+- **Commit Message**: `applications`
+
+### Progression Summary
+Added `ApplicationService` in `Source-Code/lib/services/application_service.dart` enforcing verified-only sitter applications and owner-only accept/decline.
+Configured acceptance to allow only one accepted sitter per sit and automatically decline remaining pending applications.
+Blocked overlapping accepted bookings both when applying and when accepting.
+Added `ApplicationsScreen` and linked it via the `Apps` button in `SitsScreen`.
+
+### Keylogger Report
+Latest log file exists at `setup/keylogger/Windows/logs/2026-12-31__12-00-00.log` (contents not read).
+Session changes correspond directly to the applications workflow committed in `3695e94`.
+Per `AGENTS.md` rule 5, no `git push` was performed.
+
+---
+
 ## [d6ac607] - 2026-12-31 12:23:24 IST
 
 - **Progression**: `9af1d1d` --> `d6ac607`
