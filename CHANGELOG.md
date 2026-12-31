@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [bebcb4b] - 2026-12-31 13:04:51 IST
+
+- **Progression**: `b01c833` --> `38ea08e` --> `bebcb4b`
+- **Old Commit Hash**: `b01c833`
+- **New Commit Hash**: `bebcb4b`
+- **Timestamp (IST)**: `2026-12-31 13:04:51 IST`
+- **Commit Message**: `parcel log`
+
+### Progression Summary
+Updated `Source-Code/lib/screens/parcel_log_screen.dart` to let sitters log received parcels with carrier, note, received date, storage location, and optional photo.
+Added a `Collected` action so owners can mark parcels handed over/collected (`ParcelStatus.handedOver`).
+Added in-app owner notification banner and `SnackBar` alerts whenever a parcel is logged or marked collected.
+
+### Keylogger Report
+Latest log file exists at `setup/keylogger/Windows/logs/2026-12-31__13-03-05.log` (contents not read).
+Session changes correspond directly to the parcel log workflow committed in `bebcb4b`.
+Both commits are pushed to `origin` as explicitly requested by the user.
+
+---
+
 ## [b01c833] - 2026-12-31 13:03:43 IST
 
 - **Progression**: `825b44d` --> `cfa0b75` --> `b01c833`
