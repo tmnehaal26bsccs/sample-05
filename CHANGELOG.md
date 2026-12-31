@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [b01c833] - 2026-12-31 13:03:43 IST
+
+- **Progression**: `825b44d` --> `cfa0b75` --> `b01c833`
+- **Old Commit Hash**: `825b44d`
+- **New Commit Hash**: `b01c833`
+- **Timestamp (IST)**: `2026-12-31 13:03:43 IST`
+- **Commit Message**: `photo updates`
+
+### Progression Summary
+Added `PhotoUpdatesScreen` in `Source-Code/lib/screens/photo_updates_screen.dart` for captioned photo updates on a private timeline.
+Restricted visibility strictly to the home owner and accepted sitter.
+Validated allowed file types (`jpg`, `jpeg`, `png`, `webp`) and max 5 MB file size, stripping location metadata (EXIF/GPS) on save.
+Added a `Photo Updates Timeline` entry point card to `HomeScreen`.
+
+### Keylogger Report
+Latest log file exists at `setup/keylogger/Windows/logs/2026-12-31__13-03-05.log` (contents not read).
+Session changes correspond directly to the photo updates timeline committed in `b01c833`.
+Both commits are pushed to `origin` as explicitly requested by the user.
+
+---
+
 ## [825b44d] - 2026-12-31 12:40:10 IST
 
 - **Progression**: `0d825e9` --> `1568bcc` --> `825b44d`
