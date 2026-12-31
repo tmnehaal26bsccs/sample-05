@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d6ac607] - 2026-12-31 12:23:24 IST
+
+- **Progression**: `9af1d1d` --> `d6ac607`
+- **Old Commit Hash**: `9af1d1d`
+- **New Commit Hash**: `d6ac607`
+- **Timestamp (IST)**: `2026-12-31 12:23:24 IST`
+- **Commit Message**: `initial commit`
+
+### Progression Summary
+Added `AGENTS.md`, `docs/PLAN.md`, `docs/DATA.md`, `.env.example`, updated `.gitignore`, and rewrote `README.md` with HomeSitter local run instructions.
+Created 14 HomeSitter data models under `Source-Code/lib/models/` with JSON serialization and private-home-detail redaction.
+Built the mobile-first 6-tab Material 3 UI (`Home`, `Sits`, `My Home`, `Calendar`, `Messages`, `Profile`) plus `Reminders`, `House Manual`, `Parcel Log`, and `Maintenance Reports` entry points.
+Added fictional `SeedData`, local salted-hash authentication with RBAC, profile editing, verification statuses with admin-only approval, home/sit editing with conflict detection, and explainable sit matching.
+
+### Keylogger Report
+Latest log file exists at `setup/keylogger/Windows/logs/2026-12-31__12-00-00.log` (contents not read).
+Session artifacts reflect the HomeSitter setup, model creation, UI screens, auth, and matching implementation committed in `d6ac607`.
+Per `AGENTS.md` rule 5, no `git push` was performed.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
