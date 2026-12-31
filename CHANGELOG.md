@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [825b44d] - 2026-12-31 12:40:10 IST
+
+- **Progression**: `0d825e9` --> `1568bcc` --> `825b44d`
+- **Old Commit Hash**: `0d825e9`
+- **New Commit Hash**: `825b44d`
+- **Timestamp (IST)**: `2026-12-31 12:40:10 IST`
+- **Commit Message**: `Task tracking and reminders`
+
+### Progression Summary
+Updated `Source-Code/lib/screens/reminders_screen.dart` to record and display completion timestamps when sitters check off tasks.
+Added a progress summary card (`completed / total` with `LinearProgressIndicator`) and missed/overdue task highlighting.
+Added configurable reminder lead time (`15 min`, `30 min`, `60 min`) and duplicate task prevention.
+
+### Keylogger Report
+Latest log file exists at `setup/keylogger/Windows/logs/2026-12-31__12-00-00.log` (contents not read).
+Session changes correspond directly to the task tracking and reminders update committed in `825b44d`.
+Both commits are pushed to `origin` as explicitly requested by the user.
+
+---
+
 ## [0d825e9] - 2026-12-31 12:37:56 IST
 
 - **Progression**: `c0d507c` --> `1dfda05` --> `0d825e9`
