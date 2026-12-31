@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import 'house_manual_screen.dart';
 import 'maintenance_reports_screen.dart';
 import 'parcel_log_screen.dart';
+import 'photo_updates_screen.dart';
 import 'reminders_screen.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -99,12 +100,12 @@ class HomeScreen extends StatelessWidget {
               child: ListTile(
                 leading: CircleAvatar(
                   backgroundColor: colorScheme.secondaryContainer,
-                  child: Icon(Icons.home_outlined, color: colorScheme.onSecondaryContainer),
+                  child: Icon(Icons.photo_library_outlined, color: colorScheme.onSecondaryContainer),
                 ),
-                title: const Text('No active sit selected'),
-                subtitle: const Text('Create or accept a sit request in Sits.'),
+                title: const Text('Photo Updates Timeline'),
+                subtitle: const Text('Share captioned updates privately with both parties.'),
                 trailing: const Icon(Icons.chevron_right),
-                onTap: () => onNavigateToTab?.call(1),
+                onTap: () => _open(context, const PhotoUpdatesScreen()),
               ),
             ),
           ],
