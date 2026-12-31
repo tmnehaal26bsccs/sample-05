@@ -1,1 +1,13 @@
-[BACKSPACE]
+[BACKSPACE]._create_docs/pu[BACKSPACE][BACKSPACE][CAPSLOCK]PLAN[CAPSLOCK].md_for_homesiiterv_[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]itter_,_a_home-sitting_exchange_for_trusted__neighbours_or_sitters_to_care_for_plants_and_pets,_receivbe_parcels,_follow_checklists,_sharew_[BACKSPACE][BACKSPACE]_updates,_e[BACKSPACE]report_issues_and_optionally_swap_hp[BACKSPACE]ouses.setup_tg[BACKSPACE]he_app_so_it_runs_locally._add_.gitignore,_.env.example_and_clear_[CAPSLOCK]README[CAPSLOCK]_run_instructions_
+create_models_for_usee[BACKSPACE]rs_,_homes,_sit_requests,_appliv[BACKSPACE]cations,_cg[BACKSPACE]hecklists,_reminders,_photo_updates,_parcels,_maintenn+a[BACKSPACE][BACKSPACE][BACKSPACE]ance_reports,_house_manuals_,_messages,_reviews,_swaps_and_location_sharing_sessions._folow_[BACKSPACE][BACKSPACE][BACKSPACE]low_the_template_[BACKSPACE]'s_database_approach_[BACKSPACE],_document_in_docs/[CAPSLOCK]DATA[CAPSLOCK].md_and_projecy[BACKSPACE]t[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]tect_private_home_details
+build_a_moe+d[BACKSPACE][BACKSPACE][BACKSPACE]del_[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]bile_first_layout_with_home_[BACKSPACE],_sits,_my_home,_calendar,_messages,_and_profile_pages,_[BACKSPACE][BACKSPACE]._add_entry_points_for_reminders,_house_manual.[BACKSPACE],_parcel_log_and_maintenance_reports
+add_sign_up_,_login,_and_logg[BACKSPACE]out_usng_[BACKSPACE][BACKSPACE][BACKSPACE]ing_the_template's_authentu[BACKSPACE]ication_mee[BACKSPACE]thod_or_secretly_[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]urely_hashed_passwords._protect_privayte_[BACKSPACE]+[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]te_pages_and_enforce_role_based_access
+[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]ddresses[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]ccess
+allow_users_to_view_and_edit_name,_phto_[BACKSPACE][BACKSPACE][BACKSPACE]oto,_bio,_neighbourhood,_role,_experience,_aa[BACKSPACE]vailability,_and_plant_/_pet__care_skills
+let_w[BACKSPACE]owners_add_and_edu[BACKSPACE]it_and_canceo[BACKSPACE]l_[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]approximate_area_,_dec[BACKSPACE]scription_,_plants_,_pets_needs_,_parcel_instructions,_household_notes_and_phtoo+[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]otos._keep_exact_addresses_and_entry_instructions_private
+let_the_verii[BACKSPACE]fieds[BACKSPACE]_sitters_browse_and_filter_open_sitr[BACKSPACE]s_by_r[BACKSPACE]area,_dates,_care_needs_and_experience._[UP][UP][UP][UP][DOWN][DOWN][UP][UP]
+/c[DOWN]
+[RSHIFT]'initial_commit[RSHIFT]'
+
+
+[Window: AGENTS.md - sample-05 - Visual Studio Code [Administrator] - at 2026-12-31T12:24:46] git_add_.

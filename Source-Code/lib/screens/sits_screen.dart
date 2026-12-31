@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../models/models.dart';
 import '../services/seed_data.dart';
+import 'applications_screen.dart';
 import 'browse_matches_screen.dart';
 import 'edit_sit_screen.dart';
 
@@ -92,13 +93,26 @@ class _SitsScreenState extends State<SitsScreen> {
                 subtitle: const Text(
                   'Dates are validated to prevent booking conflicts. Private addresses stay hidden until accepted.',
                 ),
-                trailing: TextButton(
-                  onPressed: () => Navigator.of(context).push(
-                    MaterialPageRoute(
-                      builder: (_) => const BrowseMatchesScreen(),
+                trailing: Wrap(
+                  spacing: 0,
+                  children: [
+                    TextButton(
+                      onPressed: () => Navigator.of(context).push(
+                        MaterialPageRoute(
+                          builder: (_) => const ApplicationsScreen(),
+                        ),
+                      ),
+                      child: const Text('Apps'),
                     ),
-                  ),
-                  child: const Text('Matches'),
+                    TextButton(
+                      onPressed: () => Navigator.of(context).push(
+                        MaterialPageRoute(
+                          builder: (_) => const BrowseMatchesScreen(),
+                        ),
+                      ),
+                      child: const Text('Matches'),
+                    ),
+                  ],
                 ),
               ),
             ),
