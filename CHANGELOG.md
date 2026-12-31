@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [7279370] - 2026-12-31 13:20:03 IST
+
+- **Progression**: `5259b15` --> `19755fd` --> `7279370`
+- **Old Commit Hash**: `5259b15`
+- **New Commit Hash**: `7279370`
+- **Timestamp (IST)**: `2026-12-31 13:20:03 IST`
+- **Commit Message**: `reviews`
+
+### Progression Summary
+Added `ReviewsScreen` in `Source-Code/lib/screens/reviews_screen.dart` for post-sit 1–5 star reviews and comments.
+Displayed average rating and completed sits count for the reviewed user.
+Prevented duplicate reviews per sit and reviewer (`sitRequestId` + `reviewerId`).
+Added a `Reviews & Ratings` entry point in `ProfileScreen`.
+
+### Keylogger Report
+Latest log file exists at `setup/keylogger/Windows/logs/2026-12-31__13-03-05.log` (contents not read).
+Session changes correspond directly to the reviews and ratings feature committed in `7279370`.
+Both commits are pushed to `origin` as explicitly requested by the user.
+
+---
+
 ## [5259b15] - 2026-12-31 13:18:15 IST
 
 - **Progression**: `5ee53ac` --> `dc8390c` --> `5259b15`
