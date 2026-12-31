@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [ac243c4] - 2026-12-31 13:09:53 IST
+
+- **Progression**: `e5188eb` --> `ce05a33` --> `ac243c4`
+- **Old Commit Hash**: `e5188eb`
+- **New Commit Hash**: `ac243c4`
+- **Timestamp (IST)**: `2026-12-31 13:09:53 IST`
+- **Commit Message**: `messaging and ai help`
+
+### Progression Summary
+Updated `Source-Code/lib/screens/messages_screen.dart` to support a private message thread per sit request.
+Added an optional `AI Help` toggle that answers only from non-private house manual sections.
+Ensured AI Help admits when unsure and directs urgent or safety issues to the owner or emergency contacts.
+
+### Keylogger Report
+Latest log file exists at `setup/keylogger/Windows/logs/2026-12-31__13-03-05.log` (contents not read).
+Session changes correspond directly to the messaging and AI help feature committed in `ac243c4`.
+Both commits are pushed to `origin` as explicitly requested by the user.
+
+---
+
 ## [e5188eb] - 2026-12-31 13:08:14 IST
 
 - **Progression**: `bebcb4b` --> `6c62014` --> `e5188eb`
