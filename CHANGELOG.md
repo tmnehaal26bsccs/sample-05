@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [5259b15] - 2026-12-31 13:18:15 IST
+
+- **Progression**: `5ee53ac` --> `dc8390c` --> `5259b15`
+- **Old Commit Hash**: `5ee53ac`
+- **New Commit Hash**: `5259b15`
+- **Timestamp (IST)**: `2026-12-31 13:18:15 IST`
+- **Commit Message**: `consent-based location`
+
+### Progression Summary
+Added `LocationSharingScreen` in `Source-Code/lib/screens/location_sharing_screen.dart` for optional, time-limited location sharing during active sits.
+Kept sharing off by default, required explicit sitter consent, capped duration at the sit end date, and allowed stopping anytime.
+Restricted visibility strictly to the approved owner and accepted sitter with no location history stored or exposed.
+Added a `Location Sharing` entry point under Home Tools in `MyHomeScreen`.
+
+### Keylogger Report
+Latest log file exists at `setup/keylogger/Windows/logs/2026-12-31__13-03-05.log` (contents not read).
+Session changes correspond directly to the consent-based location sharing feature committed in `5259b15`.
+Both commits are pushed to `origin` as explicitly requested by the user.
+
+---
+
 ## [5ee53ac] - 2026-12-31 13:14:20 IST
 
 - **Progression**: `ac243c4` --> `5b9fdcb` --> `5ee53ac`
