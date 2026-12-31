@@ -1,1 +1,29 @@
 .DS_Store
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Flutter / Dart build artifacts
+Source-Code/.dart_tool/
+Source-Code/.packages
+Source-Code/build/
+Source-Code/.flutter-plugins
+Source-Code/.flutter-plugins-dependencies
+Source-Code/coverage/
+
+# Android local config & builds
+Source-Code/android/local.properties
+Source-Code/android/.gradle/
+Source-Code/android/app/debug/
+Source-Code/android/app/release/
+*.jks
+*.keystore
+
+# IDE & editor files
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
