@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [5ee53ac] - 2026-12-31 13:14:20 IST
+
+- **Progression**: `ac243c4` --> `5b9fdcb` --> `5ee53ac`
+- **Old Commit Hash**: `ac243c4`
+- **New Commit Hash**: `5ee53ac`
+- **Timestamp (IST)**: `2026-12-31 13:14:20 IST`
+- **Commit Message**: `notifications`
+
+### Progression Summary
+Added `NotificationsScreen` in `Source-Code/lib/screens/notifications_screen.dart` covering applications, acceptance, messages, photos, parcels, reports, reminders, and missed tasks.
+Added unread count display, per-item mark-as-read action, and `Mark all read`.
+Added a `Notifications` bell icon entry point in `HomeScreen`'s `AppBar`.
+
+### Keylogger Report
+Latest log file exists at `setup/keylogger/Windows/logs/2026-12-31__13-03-05.log` (contents not read).
+Session changes correspond directly to the notifications center committed in `5ee53ac`.
+Both commits are pushed to `origin` as explicitly requested by the user.
+
+---
+
 ## [ac243c4] - 2026-12-31 13:09:53 IST
 
 - **Progression**: `e5188eb` --> `ce05a33` --> `ac243c4`
