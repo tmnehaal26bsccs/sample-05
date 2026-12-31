@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [e5188eb] - 2026-12-31 13:08:14 IST
+
+- **Progression**: `bebcb4b` --> `6c62014` --> `e5188eb`
+- **Old Commit Hash**: `bebcb4b`
+- **New Commit Hash**: `e5188eb`
+- **Timestamp (IST)**: `2026-12-31 13:08:14 IST`
+- **Commit Message**: `maintenance reports`
+
+### Progression Summary
+Updated `Source-Code/lib/screens/maintenance_reports_screen.dart` to enforce private access (owner and accepted sitter only).
+Added issue reporting dialog with category, severity, description, and optional photo filename.
+Added status tracking menu for `open`, `inProgress`, and `resolved` states plus in-app owner notification alerts.
+
+### Keylogger Report
+Latest log file exists at `setup/keylogger/Windows/logs/2026-12-31__13-03-05.log` (contents not read).
+Session changes correspond directly to the maintenance reports workflow committed in `e5188eb`.
+Both commits are pushed to `origin` as explicitly requested by the user.
+
+---
+
 ## [bebcb4b] - 2026-12-31 13:04:51 IST
 
 - **Progression**: `b01c833` --> `38ea08e` --> `bebcb4b`
